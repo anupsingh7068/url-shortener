@@ -5,7 +5,7 @@ exports.shortenUrl = async (req, res) => {
   const { originalUrl } = req.body;
   const shortCode = nanoid(6);
   const url = await Url.create({ originalUrl, shortCode });
-  res.json({ shortUrl: `http://localhost:5000/${shortCode}` });
+res.json({ shortUrl: `http://url-shortener-env.eba-iwsibhw5.ap-southeast-2.elasticbeanstalk.com/${shortCode}` });
 };
 
 exports.redirectUrl = async (req, res) => {
